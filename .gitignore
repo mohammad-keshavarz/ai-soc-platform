@@ -1,0 +1,58 @@
+# Secrets & local config
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+*.cer
+*.p12
+*.pfx
+credentials*.txt
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+coverage/
+htmlcov/
+
+# Databases & local operational data
+data/*
+!data/.gitkeep
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+
+# Runtime output
+logs/*
+reports/*
+
+# Node / frontend generated output
+node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/coverage/
+frontend/playwright-report/
+frontend/test-results/
+*.tsbuildinfo
+
+# Vendored tooling (project-local Node 22)
+.tooling/
+
+# Editors / OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Intentionally tracked: .env.example, .gitignore, migrations/, tests/,
+# docs/, scripts/, frontend/public/branding/**, frontend/public/fonts/**,
+# backend/app/assets/fonts/**
