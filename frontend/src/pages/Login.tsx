@@ -84,7 +84,8 @@ export default function LoginPage() {
             {t("app.tagline")}
           </h1>
           <p className="mt-4 max-w-md text-sm leading-relaxed text-sidebar-text/80">
-            {t("app.name")} — {t("about.aiPolicyText")}
+            {t("app.name")}
+            {t("about.aiPolicyText") ? ` — ${t("about.aiPolicyText")}` : ""}
           </p>
 
           <ul className="mt-8 space-y-3.5">

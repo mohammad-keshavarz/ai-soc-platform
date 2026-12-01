@@ -47,6 +47,10 @@ describe("localization", () => {
     expect(fa.app.name).toBe("سامانه هوشمند آگاهی؛ پشتیبانی؛ امداد مبتنی بر هوش مصنوعی");
   });
 
+  it("no longer contains the removed Persian policy sentence", () => {
+    expect(fa.about.aiPolicyText).toBe("");
+  });
+
   it("switches the i18next language and returns localized strings", async () => {
     await i18n.changeLanguage("en");
     expect(i18n.language).toBe("en");
