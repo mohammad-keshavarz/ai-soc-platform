@@ -4,6 +4,7 @@ const en = {
     short: "AI SOC",
     tagline: "Security Operations, Detection & Response",
     organization: "AYA Center · Payame Noor University",
+    subtitle: "APA Center, Payame Noor University",
   },
   nav: {
     overview: "Overview",

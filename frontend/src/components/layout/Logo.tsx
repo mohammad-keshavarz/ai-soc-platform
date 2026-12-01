@@ -1,3 +1,4 @@
+import { useTranslation } from "react-i18next";
 import { cn } from "@/lib/utils";
 
 /**
@@ -34,6 +35,7 @@ export function LogoLockup({
   compact?: boolean;
   className?: string;
 }) {
+  const { t } = useTranslation();
   return (
     <div className={cn("flex items-center gap-2.5", className)}>
       <LogoMark size={compact ? 26 : 34} onDark={onDark} />
@@ -54,6 +56,14 @@ export function LogoLockup({
             )}
           >
             Security Operations
+          </div>
+          <div
+            className={cn(
+              "truncate text-[11px] font-medium",
+              onDark ? "text-white/80" : "text-text-subtle",
+            )}
+          >
+            {t("app.subtitle")}
           </div>
         </div>
       )}

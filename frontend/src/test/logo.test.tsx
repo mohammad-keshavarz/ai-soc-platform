@@ -1,5 +1,6 @@
 import { render, screen } from "@testing-library/react";
 import { describe, expect, it } from "vitest";
+import "@/i18n";
 import { LogoLockup, LogoMark } from "@/components/layout/Logo";
 
 describe("official branding", () => {
@@ -19,5 +20,10 @@ describe("official branding", () => {
     render(<LogoLockup />);
     expect(screen.getByText(/AI SOC PLATFORM/i)).toBeInTheDocument();
     expect(screen.getByText(/Security Operations/i)).toBeInTheDocument();
+  });
+
+  it("renders the localized branding subtitle", () => {
+    render(<LogoLockup />);
+    expect(screen.getByText("APA Center, Payame Noor University")).toBeInTheDocument();
   });
 });

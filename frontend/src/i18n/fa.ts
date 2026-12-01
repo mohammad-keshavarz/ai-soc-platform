@@ -6,6 +6,7 @@ const fa: TranslationShape = {
     short: "SOC هوشمند",
     tagline: "عملیات امنیت، تشخیص و پاسخ",
     organization: "مرکز آیا دانشگاه پیام نور",
+    subtitle: "مرکز آپا دانشگاه پیام نور",
   },
   nav: {
     overview: "نمای کلی",

@@ -8,6 +8,7 @@ import {
   type ReactNode,
 } from "react";
 import { useQueryClient } from "@tanstack/react-query";
+import i18n from "@/i18n";
 import { api, tokenStore } from "@/services/api";
 import type { Locale, Theme, TokenPair, User } from "@/services/types";
 
@@ -61,6 +62,7 @@ export function PreferencesProvider({ children }: { children: ReactNode }) {
   const setLocale = useCallback(
     (next: Locale) => {
       setLocaleState(next);
+      void i18n.changeLanguage(next);
       queryClient.invalidateQueries();
     },
     [queryClient],
