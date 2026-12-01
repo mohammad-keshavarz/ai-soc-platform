@@ -43,6 +43,10 @@ describe("localization", () => {
     expect(fa.app.subtitle).toBe("مرکز آپا دانشگاه پیام نور");
   });
 
+  it("has the approved Persian product tagline", () => {
+    expect(fa.app.name).toBe("سامانه هوشمند آگاهی؛ پشتیبانی؛ امداد مبتنی بر هوش مصنوعی");
+  });
+
   it("switches the i18next language and returns localized strings", async () => {
     await i18n.changeLanguage("en");
     expect(i18n.language).toBe("en");

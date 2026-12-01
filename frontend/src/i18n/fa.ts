@@ -2,7 +2,7 @@ import type { TranslationShape } from "./en";
 
 const fa: TranslationShape = {
   app: {
-    name: "سامانه هوشمند عملیات امنیت",
+    name: "سامانه هوشمند آگاهی؛ پشتیبانی؛ امداد مبتنی بر هوش مصنوعی",
     short: "SOC هوشمند",
     tagline: "عملیات امنیت، تشخیص و پاسخ",
     organization: "مرکز آیا دانشگاه پیام نور",
